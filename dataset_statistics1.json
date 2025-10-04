@@ -1,0 +1,25 @@
+{
+    "Number of observations": 689364,
+    "Size of obser": 6204276,
+    "Number of variables": 9,
+    "Cells": 6204276,
+    "Duplicate rows": 0,
+    "Duplicate rows (%)": 0.0,
+    "Missing cells": 821888,
+    "Missing cells (%)": 13.25,
+    "Number of columns with missing values": 2,
+    "Number of columns with all missing values": 0,
+    "Memory_size_bytes": 170419423,
+    "Memory_size_mb": 162.52,
+    "Missing cells (%) per column": {
+        "loanId": 0.0,
+        "installmentIndex": 0.0,
+        "isCollection": 0.0,
+        "paymentDate": 0.0,
+        "principal": 0.0,
+        "fees": 0.0,
+        "paymentAmount": 0.0,
+        "paymentStatus": 23.8,
+        "paymentReturnCode": 95.43
+    }
+}

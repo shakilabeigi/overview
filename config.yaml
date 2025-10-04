@@ -1,0 +1,11 @@
+key_mapping:
+  n: "Number of observations"
+  n_var: "Number of variables"
+  memory_size: "Total size in memory"
+  record_size: "Average record size in memory"
+  n_cells_missing: "Missing cells"
+  n_vars_with_missing: "Number of columns with missing values"
+  n_vars_all_missing: "Number of columns with all missing values"
+  p_cells_missing: "Missing cells (%)"
+  n_duplicates: "Duplicate rows"
+  p_duplicates: "Duplicate rows (%)"
